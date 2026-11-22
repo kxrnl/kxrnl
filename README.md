@@ -12,8 +12,9 @@ Always picking up something new. -->
 ---
 
 ### About
-Self-taught, mostly learning by building small things and breaking them.
-Spend most of my time between game dev experiments, web projects, and discovering new tools.
+Self-taught builder learning by taking small ideas apart, breaking them, and putting them back together properly.
+
+Focused on turning rough everyday problems into simple tools and finished projects rather than endless experiments.
 
 ---
 
@@ -49,6 +50,12 @@ Spend most of my time between game dev experiments, web projects, and discoverin
 **[GoTypist](https://github.com/kxrnl/GoTypist)** ▪ Mini Project / Experiment ▪ <img height="18" src="https://skillicons.dev/icons?i=golang&theme=dark" />
 
 - Insipired from [MonkeyType's](https://monkeytype.com) simple UI and the core mechanics of testing your ability to type quick and efficiently.
+
+<br/>
+
+**[M.A.P.S](https://github.com/kxrnl/MAPS/releases/latest/download/maps-demo.exe)** ▪ School Project / Hybrid CLI Tool ▪ <img height="18" src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+
+- **Modular Architecture Project Scaffolder** — C++17 **console menu tool** that scaffolds starter projects (*HTML, C, C++, PY*), imports tracked folders, and opens them in Explorer.
 
 <br/>
 

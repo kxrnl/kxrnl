@@ -12,9 +12,7 @@ Always picking up something new. -->
 ---
 
 ### About
-Self-taught builder learning by taking small ideas apart, breaking them, and putting them back together properly.
-
-Focused on turning rough everyday problems into simple tools and finished projects rather than endless experiments.
+FEU Tech student who builds simple tools for real problems I run into. Self-taught in web development, now going deeper into networking and cybersecurity.
 
 ---
 

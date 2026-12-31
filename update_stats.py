@@ -16,7 +16,8 @@ def fetch(url):
 def build(haka, code):
 	times = sorted(haka["data"]["languages"], key=lambda l: -l["total_seconds"])[:LIMIT]
 	xps = sorted(code["languages"].items(), key=lambda l: -l[1]["xps"])[:LIMIT]
-	rows = ["| Hackatime | Time | Code::Stats | XP |", "| :-- | --: | :-- | --: |"]
+	pad = "&nbsp;" * 60  # widens the table
+	rows = [f"| Hackatime{pad} | Time | Code::Stats{pad} | XP |", "| :-- | --: | :-- | --: |"]
 	for t, x in zip_longest(times, xps):
 		left = f"{t['name']} | {int(t['total_seconds'] // 3600)}h {int(t['total_seconds'] % 3600 // 60)}m" if t else " | "
 		right = f"{x[0]} | {x[1]['xps']:,}" if x else " | "

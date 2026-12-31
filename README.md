@@ -63,6 +63,16 @@ _More projects to come..._
 ### Stats
 
 <!--stats:start-->
+| Hackatime | Time | Code::Stats | XP |
+| :-- | --: | :-- | --: |
+| HTML | 72h 33m | TypeScript (JSX) | 1,317 |
+| CSS | 67h 15m | CSS | 940 |
+| JavaScript | 45h 46m | HTML | 522 |
+| TypeScript | 27h 59m | Python | 51 |
+| Markdown | 8h 47m | TypeScript | 24 |
+| JSON | 7h 48m | XML | 19 |
+| C++ | 7h 3m | Plain text | 11 |
+| Go | 4h 59m | JSON | 4 |
 <!--stats:end-->
 
 ---

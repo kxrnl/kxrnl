@@ -77,4 +77,4 @@ _More projects to come..._
 
 ---
 ### Links
-[Portfolio](https://kxrnl.github.io) · [Instagram](https://www.instagram.com/kxrnl.main/) · [Discord](https://www.discord.com/users/489963091019169802) · [Email](mailto:montecilloterence4@gmail.com)
+[Portfolio](https://tmontecillo.dev) · [Instagram](https://www.instagram.com/kxrnl.main/) · [Discord](https://www.discord.com/users/489963091019169802) · [Email](mailto:contact@tmontecillo.dev)

@@ -7,27 +7,29 @@ Always picking up something new. -->
 
 <!-- <br> -->
 
-[![Check Profile](https://img.shields.io/badge/Check_My_Profile-blue)](https://kxrnl.github.io) ![](https://komarev.com/ghpvc/?username=kxrnl&abbreviated=true&color=lightgrey) ![](https://img.shields.io/badge/Active%20Developer-green)
+[![Check Profile](https://img.shields.io/badge/Check_My_Profile-blue)](https://tmontecillo.dev) ![](https://komarev.com/ghpvc/?username=kxrnl&abbreviated=true&color=lightgrey) ![](https://img.shields.io/badge/Active%20Developer-green)
 
 ---
 
 ### About
-FEU Tech student who builds simple tools for real problems I run into. Self-taught in web development, now going deeper into networking and cybersecurity.
+FEU Tech student who builds simple tools for real problems I run into. Self-taught in web development, currently studying networking and cybersecurity.
+
+**_Open to internships in web or software development and networking._**
 
 ---
 
 ### Skills
 <div align=center>
-	<img src="https://skillicons.dev/icons?i=js,lua,java,cs,python,cpp,html,css,react,godot,blender,robloxstudio,firebase,supabase,vscodium,windows,linux&perline=9&theme=dark" />
+	<img src="https://skillicons.dev/icons?i=html,css,js,react,svelte,lua,cpp,firebase,supabase,vscodium,windows,linux&perline=9&theme=dark" />
 </div>
 
 ---
 
 ### Currently
-- Working on: **Porting RoFind into React.js** & **KERNL Archives**
-- Learning: **Web & App Development and Security**
-- Reading / watching: **Anything really**
-- I love APIs.
+- Working on: **Building freelance portfolio**
+- Learning: **Web & app development, networking and security**
+- Watching next: **[my Letterboxd watchlist](https://letterboxd.com/SAINT_KERNL/watchlist/)**
+- I love APIs: **build something once and others can use it anywhere with a single request.**
 
 ---
 
@@ -35,23 +37,23 @@ FEU Tech student who builds simple tools for real problems I run into. Self-taug
 [⭐] **[RoFind](https://ro-find.vercel.app)** ▪ Personal Project ▪ <img height="18" src="https://skillicons.dev/icons?i=html,css,js,vercel&theme=dark" />
 
 - An **open-source platform** where players recommend, rate, and discover games together. Inspired by Better Discovery - Mariage Sorcière on Roblox.
-- Incorporated **manipulation of DOM elements** and Uses of the **Roblox API**.
+- Built with **DOM manipulation**, **Firebase**, **OAuth** sign-in and the **Roblox API**.
 
 <br />
 
-[⭐] **[KERNL Archives](https://kernl-archives.vercel.app/)** ▪ Portfolio / Archive ▪ <img height="18" src="https://skillicons.dev/icons?i=react,supabase,vercel&theme=dark" />
+[⭐] **[KERNL Archives](https://kernl-archives.vercel.app/)** ▪ Portfolio / Archive ▪ <img height="18" src="https://skillicons.dev/icons?i=react,vercel&theme=dark" />
 
-- An archive to all of my development journey throughout my current projects and future projects.
+- An archive of my development journey through current and future projects.
 
 <br/>
 
 **[GoTypist](https://github.com/kxrnl/GoTypist)** ▪ Mini Project / Experiment ▪ <img height="18" src="https://skillicons.dev/icons?i=golang&theme=dark" />
 
-- Insipired from [MonkeyType's](https://monkeytype.com) simple UI and the core mechanics of testing your ability to type quick and efficiently.
+- **Terminal based** typing test written in Go. Inspired by [MonkeyType's](https://monkeytype.com) simple UI and the core mechanics of testing your ability to type quickly and efficiently.
 
 <br/>
 
-**[M.A.P.S](https://github.com/kxrnl/MAPS/releases/latest/download/maps-demo.exe)** ▪ School Project / Hybrid CLI Tool ▪ <img height="18" src="https://skillicons.dev/icons?i=cpp&theme=dark" />
+**[M.A.P.S](https://github.com/kxrnl/MAPS)** ▪ School Project / Hybrid CLI Tool ▪ <img height="18" src="https://skillicons.dev/icons?i=cpp&theme=dark" />
 
 - **Modular Architecture Project Scaffolder** — C++17 **console menu tool** that scaffolds starter projects (*HTML, C, C++, PY*), imports tracked folders, and opens them in Explorer.
 

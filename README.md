@@ -62,7 +62,10 @@ _More projects to come..._
 ---
 ### Stats
 
-![](https://github-readme-stats.hackclub.dev/api/wakatime?username=6480&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8)
+<p align="center">
+	<img width="49%" src="https://github-readme-stats.hackclub.dev/api/wakatime?username=6480&api_domain=hackatime.hackclub.com&theme=transparent&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&hide_border=true" />
+	<img width="49%" src="https://codestats-badge-reloaded.vercel.app/api/card?user=YOUR_USERNAME&theme=auto&borderless=true&limit=8" />
+</p>
 
 ---
 ### Links

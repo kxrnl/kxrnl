@@ -67,14 +67,14 @@ _More projects to come..._
 <!--stats:start-->
 | Hackatime&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Time | Code::Stats&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | XP |
 | :-- | --: | :-- | --: |
-| HTML | 72h 33m | TypeScript (JSX) | 1,317 |
-| CSS | 67h 15m | CSS | 940 |
-| JavaScript | 45h 46m | HTML | 522 |
-| TypeScript | 27h 59m | Python | 51 |
-| Markdown | 8h 47m | TypeScript | 24 |
-| JSON | 7h 48m | XML | 19 |
-| C++ | 7h 3m | Plain text | 11 |
-| Go | 4h 59m | JSON | 4 |
+| HTML | 72h 33m | CSS | 2,096 |
+| CSS | 67h 15m | TypeScript (JSX) | 1,317 |
+| JavaScript | 45h 46m | Svelte | 924 |
+| TSX | 25h 54m | HTML | 522 |
+| Markdown | 8h 47m | Markdown | 495 |
+| JSON | 7h 48m | Python | 51 |
+| C++ | 7h 3m | TypeScript | 24 |
+| Go | 4h 59m | XML | 19 |
 <!--stats:end-->
 
 ---

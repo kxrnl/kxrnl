@@ -67,10 +67,10 @@ _More projects to come..._
 <!--stats:start-->
 | Hackatime&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Time | Code::Stats&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | XP |
 | :-- | --: | :-- | --: |
-| HTML | 72h 33m | CSS | 2,096 |
-| CSS | 67h 15m | TypeScript (JSX) | 1,317 |
-| JavaScript | 45h 46m | Svelte | 924 |
-| TSX | 25h 54m | HTML | 522 |
+| HTML | 72h 33m | CSS | 4,006 |
+| CSS | 67h 15m | Svelte | 3,004 |
+| JavaScript | 45h 46m | TypeScript (JSX) | 1,317 |
+| TSX | 25h 54m | HTML | 560 |
 | Markdown | 8h 47m | Markdown | 495 |
 | JSON | 7h 48m | Python | 51 |
 | C++ | 7h 3m | TypeScript | 24 |
